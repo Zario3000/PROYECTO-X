@@ -1,0 +1,34 @@
+body{
+    color: white;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card-especialidad{
+    background-color: rgb(50, 50, 105);
+    width: 400px;
+}
+img{
+    width: 200px;
+}
+nav{
+    background-color: aqua;
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.card-inicio-sesion{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   
+}
+button{
+    border-radius: 10px;
+}
+input{
+    border-radius: 10px;
+}
